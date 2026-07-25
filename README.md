@@ -8,7 +8,7 @@ Prompts e testes de IA Generativa
 Tutoriais e exemplos práticos
 Objetivo: Aprender e construir com IA 🚀
 
-## 1- Escola Tech_nova
+## 1- Escola Tech_nova 25-07-2026
 📚 IA Educacional - Tira Dúvidas de Cursos de Tecnologia
 
 Este projeto é uma IA criada no Google Studio AI com o objetivo de responder 
