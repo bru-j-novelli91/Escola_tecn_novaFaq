@@ -1,0 +1,6 @@
+{
+  "name": "Escola Tech_Nova - Atendimento & FAQ",
+  "description": "Atendimento oficial para alunos e interessados nos cursos da Escola Tech_Nova. Tire dúvidas sobre Inteligência Artificial, Power BI, Programação e certificados com base no FAQ oficial.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
